@@ -11,7 +11,7 @@ memoria.
 > - Juan Salazar: jucasamesa2@gmail.com,
 > - John Alvarado: John.alvaradocristancho@gmail.com
 > - Miguel Mojica: chapid99@gmail.com
-**Director**: Joan Escamilla Fuster
+> - **Director**: Joan Escamilla Fuster
 ---
 
 ## Objetivo
