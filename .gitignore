@@ -1,4 +1,5 @@
 # Datos confidenciales — NUNCA versionar (información clínica de pacientes)
+# Mantener fuera del historial cualquier insumo granular o temporal derivado.
 *.parquet
 *.csv.gz
 bases/

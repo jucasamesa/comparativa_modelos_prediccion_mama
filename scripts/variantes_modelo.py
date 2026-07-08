@@ -30,6 +30,7 @@ import pandas as pd
 BASES = "bases"
 
 # ------------------------------------------------------------------ constantes
+# Listas de exclusion documentan reglas del pipeline; no contienen datos sensibles.
 CAC_LEAKAGE = [
     'incidentes', 'cancer_mama', 'mama',
     'v17nombredelaneoplasiacncerotumo', 'v18fechadediagnsticodelcncerrepo',
