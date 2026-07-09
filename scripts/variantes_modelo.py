@@ -29,6 +29,11 @@ import pandas as pd
 
 BASES = "bases"
 
+# En esta fase, la comparación está diseñada para aislar el efecto de la imputación
+# de variables continuas. Las dos variantes mantienen idéntico el resto del pipeline,
+# de modo que cualquier diferencia en métricas se atribuya exclusivamente al tratamiento
+# de NaN vs imputación por mediana.
+
 # ------------------------------------------------------------------ constantes
 # Listas de exclusion documentan reglas del pipeline; no contienen datos sensibles.
 CAC_LEAKAGE = [

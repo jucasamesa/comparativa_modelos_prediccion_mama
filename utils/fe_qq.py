@@ -4,6 +4,10 @@
 Provee:
   - plot_qq_raw_vs_log1p: QQ raw vs log1p, transformada bajo su versión cruda.
   - find_log1p_candidates: recomienda log1p según curvatura/cola del QQ y mejora real.
+
+Estas utilidades se usan para evaluar no solo la asimetría de una variable, sino también
+la estructura de cola y la consistencia de la práctica de normalización antes de aplicar
+transformaciones en modelos sensibles a la escala.
 """
 import math
 
