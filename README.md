@@ -6,6 +6,9 @@ El repositorio contiene el código de **modelado, comparación de algoritmos, in
 y diseño operativo**, junto con los artefactos de resultados agregados y las figuras de la
 memoria.
 
+Nota de trazabilidad: los resultados versionados son artefactos agregados; las bases clinicas
+fuente no forman parte del repositorio.
+
 > **Autoría.** Este proyecto se desarrollo para la maestría de Inteligencia Artificial
 > de la Universidad Internacional de la Rioja (UNIR). Y los autores fueron:
 > - Juan Salazar: jucasamesa2@gmail.com,
