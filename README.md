@@ -6,6 +6,9 @@ El repositorio contiene el código de **modelado, comparación de algoritmos, in
 y diseño operativo**, junto con los artefactos de resultados agregados y las figuras de la
 memoria.
 
+Nota de proceso: los notebooks y scripts están organizados para mantener la trazabilidad de cada
+fase de análisis, de modo que la comparación de variantes se pueda reproducir paso a paso.
+
 Nota de trazabilidad: los resultados versionados son artefactos agregados; las bases clinicas
 fuente no forman parte del repositorio.
 
@@ -14,7 +17,7 @@ fuente no forman parte del repositorio.
 > - Juan Salazar: jucasamesa2@gmail.com,
 > - John Alvarado: John.alvaradocristancho@gmail.com
 > - Miguel Mojica: chapid99@gmail.com
-**Director**: Joan Escamilla Fuster
+> - **Director**: Joan Escamilla Fuster
 ---
 
 ## Objetivo
